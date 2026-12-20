@@ -275,6 +275,34 @@
   .shot-card .cap{font-size:11.5px;color:var(--muted);margin-top:8px;text-align:center;line-height:1.4}
   @media(max-width:860px){.shot-grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:640px){.shot-grid{grid-template-columns:1fr}.shot-card .shot-img{height:220px}}
+
+  /* ===== 新增项目（Excel / Tableau / SPSS）图表放大居中 ===== */
+  [data-proj="excel"] .shot-grid,
+  [data-proj="tableau"] .shot-grid,
+  [data-proj="spss"] .shot-grid{grid-template-columns:repeat(2,1fr);gap:22px;margin:24px 0}
+  [data-proj="excel"] .shot-card .shot-img,
+  [data-proj="tableau"] .shot-card .shot-img,
+  [data-proj="spss"] .shot-card .shot-img{height:330px;padding:10px;background:#0b1024}
+  [data-proj="excel"] .shot-card .cap,
+  [data-proj="tableau"] .shot-card .cap,
+  [data-proj="spss"] .shot-card .cap{font-size:12.5px;line-height:1.55;margin-top:10px}
+  [data-proj="excel"] .shot-grid:has(> .shot-card:only-child),
+  [data-proj="tableau"] .shot-grid:has(> .shot-card:only-child),
+  [data-proj="spss"] .shot-grid:has(> .shot-card:only-child){grid-template-columns:1fr}
+  [data-proj="excel"] .shot-grid:has(> .shot-card:only-child) .shot-img,
+  [data-proj="tableau"] .shot-grid:has(> .shot-card:only-child) .shot-img,
+  [data-proj="spss"] .shot-grid:has(> .shot-card:only-child) .shot-img{height:500px}
+  @media(max-width:860px){
+    [data-proj="excel"] .shot-grid,
+    [data-proj="tableau"] .shot-grid,
+    [data-proj="spss"] .shot-grid{grid-template-columns:1fr!important}
+    [data-proj="excel"] .shot-card .shot-img,
+    [data-proj="tableau"] .shot-card .shot-img,
+    [data-proj="spss"] .shot-card .shot-img{height:260px}
+    [data-proj="excel"] .shot-grid:has(> .shot-card:only-child) .shot-img,
+    [data-proj="tableau"] .shot-grid:has(> .shot-card:only-child) .shot-img,
+    [data-proj="spss"] .shot-grid:has(> .shot-card:only-child) .shot-img{height:300px}
+  }
 </style>
 </head>
 <body>
@@ -379,11 +407,9 @@
     <div class="skill skill-link" data-skill="python" role="button" tabindex="0" title="点击查看 Python 数据分析项目"><b>Python</b><div class="what">pandas 数据清洗合并 · numpy 计算 · jieba 分词 · matplotlib / seaborn 绘图 · 全流程可复现</div><div class="skill-tip">点击查看 <span>→</span></div></div>
     <div class="skill skill-link" data-skill="sql" role="button" tabindex="0" title="点击查看 SQL 电商数据分析项目"><b>SQL</b><div class="what">增删改查 · 多表关联 · 窗口函数 · 聚合分组统计</div><div class="skill-tip">点击查看 <span>→</span></div></div>
     <div class="skill skill-link" data-skill="dataviz" role="button" tabindex="0" title="点击查看 Excel 可视化项目"><b>数据可视化</b><div class="what">matplotlib / seaborn / ECharts · Excel 透视表与切片器联动仪表盘 · 中英双语图表 · 规范配色与信息层级</div><div class="skill-tip">点击查看 <span>→</span></div></div>
-    <div class="skill-group" style="display:contents">
-      <div class="skill skill-link" data-skill="excel"><b>Excel</b>数据透视表 · 切片器 · 动态仪表板</div>
-      <div class="skill skill-link" data-skill="tableau"><b>Tableau</b>工作表 · 仪表板 · 交互联动</div>
-      <div class="skill skill-link" data-skill="spss"><b>SPSS</b>描述统计 · 回归 · 因子 · 聚类 · 判别</div>
-    </div>
+    <div class="skill skill-link" data-skill="excel" role="button" tabindex="0" title="点击查看 Excel 超市数据可视化项目"><b>Excel</b><div class="what">数据透视表 · 数据透视图 · 切片器报表连接 · 动态仪表板 · 超市销售数据分析</div><div class="skill-tip">点击查看 <span>→</span></div></div>
+    <div class="skill skill-link" data-skill="tableau" role="button" tabindex="0" title="点击查看 Tableau 超市数据可视化项目"><b>Tableau</b><div class="what">计算字段 · 双轴地图 · 环形图 · 表计算 RANK TOP5 · 仪表板交互联动</div><div class="skill-tip">点击查看 <span>→</span></div></div>
+    <div class="skill skill-link" data-skill="spss" role="button" tabindex="0" title="点击查看 SPSS 期末项目"><b>SPSS</b><div class="what">描述统计 · 相关 · 多元回归 · 因子分析 · 聚类判别 · 方差与非参数检验</div><div class="skill-tip">点击查看 <span>→</span></div></div>
     <div class="skill"><b>蓝鲸数据挖掘</b><div class="what">数据预处理 · 分类 / 聚类 / 关联规则建模 · 模型评估与结果解读</div></div>
     <div class="skill"><b>统计建模</b><div class="what">线性 / Logistic 回归 · 聚类 · 因子分析 · SEM 结构方程 · 信效度检验</div></div>
     <div class="skill"><b>AI 智能体应用</b><div class="what">熟练运用国内外 AI 辅助数据分析 · 大模型 API 接入 · 提示词编写</div></div>
